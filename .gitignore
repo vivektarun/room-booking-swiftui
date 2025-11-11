@@ -1,0 +1,79 @@
+# ========================
+# Xcode & macOS
+# ========================
+DerivedData/
+build/
+*.xcworkspace
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+.DS_Store
+
+# ========================
+# Swift Package Manager
+# ========================
+/.build/
+/Packages/
+.swiftpm/
+
+# ========================
+# CocoaPods
+# ========================
+Pods/
+Podfile.lock
+
+# ========================
+# Carthage
+# ========================
+Carthage/Build/
+Carthage/Checkouts/
+
+# ========================
+# Fastlane
+# ========================
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# ========================
+# Environment / Secrets
+# ========================
+.env
+*.key
+*.plist
+GoogleService-Info.plist  # Firebase config
+*.pem
+*.mobileprovision
+
+# ========================
+# Logs / Temporary Files
+# ========================
+*.log
+*.tmp
+*.swp
+*.orig
+
+# ========================
+# Xcode User Data
+# ========================
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserdatad
+UserInterfaceState.xcuserstate
+
+# ========================
+# Swift Playground
+# ========================
+timeline.xctimeline
+playground.xcworkspace
+
+# ========================
+# Others
+# ========================
+*.bak
+.idea/
+.vscode/
+
