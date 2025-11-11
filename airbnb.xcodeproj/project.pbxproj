@@ -9,12 +9,14 @@
 /* Begin PBXBuildFile section */
 		F93B5EE92EC3D1B800F68362 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = F93B5EE82EC3D19700F68362 /* .gitignore */; };
 		F93B5EF02EC3D29300F68362 /* .env in Sources */ = {isa = PBXBuildFile; fileRef = F93B5EEF2EC3D29300F68362 /* .env */; };
+		F93B5EF22EC3D3E400F68362 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = F93B5EF12EC3D3E400F68362 /* README.md */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		F93B5ED42EC3CE4600F68362 /* airbnb.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = airbnb.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F93B5EE82EC3D19700F68362 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		F93B5EEF2EC3D29300F68362 /* .env */ = {isa = PBXFileReference; lastKnownFileType = text; path = .env; sourceTree = "<group>"; };
+		F93B5EF12EC3D3E400F68362 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -39,6 +41,7 @@
 		F93B5ECB2EC3CE4500F68362 = {
 			isa = PBXGroup;
 			children = (
+				F93B5EF12EC3D3E400F68362 /* README.md */,
 				F93B5EEF2EC3D29300F68362 /* .env */,
 				F93B5EE82EC3D19700F68362 /* .gitignore */,
 				F93B5ED62EC3CE4600F68362 /* airbnb */,
@@ -118,6 +121,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F93B5EF22EC3D3E400F68362 /* README.md in Resources */,
 				F93B5EE92EC3D1B800F68362 /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
